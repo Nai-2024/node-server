@@ -14,7 +14,7 @@ const app = express(); // Creating an instance of Express, which is our server a
 
 // rout handelr
 app.get('/', (req, res) => { // '/' This is the homepage route req → request from user . res → response you send back
-  res.send('Hello World'); // Sends response to browser
+  res.send('Hey Server'); // Sends response to browser
 });
 
 const PORT = process.env.PORT || 5001; // Use the PORT environment variable if available, otherwise default to 5001
